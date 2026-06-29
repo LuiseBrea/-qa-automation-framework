@@ -1,0 +1,23 @@
+{
+  "name": "-qa-automation-framework",
+  "version": "1.0.0",
+  "description": "Enterprise QA Automation Framework with Playwright and JavaScript",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LuiseBrea/-qa-automation-framework.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/LuiseBrea/-qa-automation-framework/issues"
+  },
+  "homepage": "https://github.com/LuiseBrea/-qa-automation-framework#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^26.0.1"
+  }
+}
